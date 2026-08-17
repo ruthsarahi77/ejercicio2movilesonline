@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Ejercicio2-rl",
+    "slug": "ejercicio2-rl",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
